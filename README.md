@@ -27,12 +27,17 @@ pip install -r requirements.txt
 cp .env.example .env
 # Edit .env and add your ANTHROPIC_API_KEY
 
-# 3. Extract slides from PDFs
+# 3. Add your course slide PDFs
+# Place your PDF files in the course_slides/ directory
+
+# 4. Extract slides from PDFs
 python src/ingest.py
 
-# 4. Embed slides into ChromaDB
+# 5. Embed slides into ChromaDB
 python src/embed.py
 ```
+
+> **Note:** The `course_slides/` directory is intentionally empty in this repo. Add your own PDF files there before running the pipeline.
 
 ## Usage
 

@@ -18,4 +18,5 @@ venv/
 # macOS
 .DS_Store
 .venv/
-course_slides/
+course_slides/*
+!course_slides/.gitkeep
