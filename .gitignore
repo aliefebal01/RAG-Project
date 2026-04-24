@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Generated ChromaDB vector store
+data/chroma/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# macOS
+.DS_Store

@@ -1,0 +1,5 @@
+pydantic-ai
+pypdf
+chromadb
+sentence-transformers
+python-dotenv
